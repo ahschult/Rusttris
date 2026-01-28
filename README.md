@@ -39,8 +39,8 @@ You will need the Rust toolchain installed. If you don't have it, get it at [rus
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/yourusername/rust-tris.git](https://github.com/yourusername/rust-tris.git)
-    cd rust-tris
+    git clone [https://github.com/ahshcult/rusttris.git](https://github.com/ahschult/rust-tris.git)
+    cd rusttris
     ```
 
 2.  **Add Dependencies:**
